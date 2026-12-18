@@ -1,0 +1,12 @@
+{
+    "recommendations": [
+        "appscat.plcsim-vscode",
+        "augustocdias.tasks-shell-input",
+        "avm-engineering.boost",
+        "controlforgesystems.controlforge-structured-text",
+        "davidanson.vscode-markdownlint",
+        "ironplc.ironplc-vscode",
+        "pkief.material-icon-theme",
+        "smookcreative.structuredtext",
+    ]
+}
